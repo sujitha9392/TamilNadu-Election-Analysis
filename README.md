@@ -1,110 +1,312 @@
-Tamil Nadu Election Analysis 2021 vs 2026
-------------------------------------------
+# Tamil Nadu Election Analysis 2021 vs 2026
 
-* Project Overview
+## Election Data Analysis and Power BI Dashboard
 
-  This project analyzes Tamil Nadu Assembly Election data for the years 2021 and 2026. The main goal of this project is to understand voting patterns, regional seat distribution, constituency-level changes, party performance, and election competitiveness.
+This project analyzes Tamil Nadu Assembly Election data for the years 2021 and 2026.
 
-  The project was built using Python, Pandas, and Power BI. Python was used for data cleaning and analysis, while Power BI was used to create an interactive dashboard.
+The goal of this project is to understand regional voting patterns, constituency-level changes, party performance, flipped constituencies, and election competitiveness using Python and Power BI.
 
-* Objective
+Python was used for data cleaning and analysis, while Power BI was used to build an interactive dashboard and present insights visually.
 
-  The objective of this project is to answer the following questions:
+---
 
-    1. How did different regions vote in Tamil Nadu?
-    2. Which constituencies changed winning parties?
-    3. Which parties gained or lost seats?
-    4. Was the 2026 election more competitive than 2021?
-    5. Which constituencies had strong victory margins and close contests?
+## Project Overview
 
-* Tools and Technologies Used
+Election data contains valuable information about how people vote across different regions and constituencies.
 
-    - Python
-    - Pandas
-    - Power BI
-    - CSV Files
-    - Data Cleaning
-    - Data Visualization
-    - Exploratory Data Analysis
+In this project, I analyzed Tamil Nadu constituency-wise election results for 2021 and 2026 to compare how the election outcome changed over time.
 
-* Dataset
+The analysis focuses on:
 
-  The project uses constituency-wise election datasets.
+- Region-wise seat distribution
+- Winning party comparison
+- Constituency flips
+- Party performance
+- Victory margin analysis
+- Strongholds and battleground constituencies
+- Election competitiveness
 
-  Files used in this project:
-    Raw Data Files
+---
 
-    1. constituency_master.csv
-    2. tn2021_results.csv
-    3. tn2026_results.csv
+## Objectives
 
-    Processed Analysis Tables
-    1. closest_10_2021
-    2. closest_10_2026
-    3. constituency_flip
-    4. flip_summary
-    5. margin_2021
-    6. margin_2026
-    7. region_seat_comparison
-    8. strongholds_10_2021
-    9. strongholds_10_2026
-    10. winner_2021
-    11. winner_2026
+The main objective of this project is to answer the following questions:
 
+- How did different regions vote in Tamil Nadu?
+- Which constituencies changed winning parties between 2021 and 2026?
+- Which parties gained or lost seats?
+- Was the 2026 election more competitive than 2021?
+- Which constituencies had strong victory margins?
+- Which constituencies had close contests?
 
- The dataset contains details such as constituency name, region, party, candidate, votes, winner, and margin of victory.
+---
 
-* Project Workflow
+## Tools and Technologies Used
 
-   1. Collected election datasets for 2021 and 2026.
-   2. Cleaned constituency names and corrected mismatches.
-   3. Merged constituency master data with election result data.
-   4. Identified winning party for each constituency.
-   5. Calculated constituency flips between 2021 and 2026.
-   6. Calculated margin of victory.
-   7. Created Power BI dashboard pages for analysis.
-   8. Generated insights from the dashboard.
+- Python
+- Pandas
+- Power BI
+- CSV Files
+- Data Cleaning
+- Exploratory Data Analysis
+- Data Visualization
+- Dashboard Storytelling
 
-* Dashboard Pages
+---
 
-    - Geographic Story
+## Dataset
 
-           This page shows region-wise seat distribution and party performance across Tamil Nadu regions.
+The project uses constituency-wise Tamil Nadu election datasets.
 
-    - Constituency Flip Story
+### Raw Data Files
 
-           This page shows constituencies where the winning party changed between 2021 and 2026.
+```text
+constituency_master.csv
+tn2021_results.csv
+tn2026_results.csv
+```
 
-    - Margin of Victory Analysis
+### Processed Analysis Tables
 
-            This page compares average victory margins and identifies strongholds and battleground constituencies.
+```text
+closest_10_2021
+closest_10_2026
+constituency_flip
+flip_summary
+margin_2021
+margin_2026
+region_seat_comparison
+strongholds_10_2021
+strongholds_10_2026
+winner_2021
+winner_2026
+```
 
-     - Key Insights
+The dataset contains information such as:
 
-            -> Total constituencies analyzed: 234
-            -> Total regions analyzed: 6
-            -> Total flipped constituencies: 71
-            -> Constituencies with no change: 163
-            -> Average margin in 2021: 22,717.83
-            -> Average margin in 2026: 16,742.37
-  The average margin decreased in 2026, which indicates that the 2026 election was more competitive.
+- Constituency name
+- Region
+- Party
+- Candidate
+- Votes
+- Winning party
+- Margin of victory
 
-* Dashboard Preview
+---
 
-   Geographic Story
+## Project Workflow
 
-      ![Dashboard Page 1](image-1.png)
+```text
+Collect election datasets
+        ↓
+Clean constituency names
+        ↓
+Fix name mismatches
+        ↓
+Merge master data with election results
+        ↓
+Identify winner for each constituency
+        ↓
+Calculate constituency flips
+        ↓
+Calculate victory margins
+        ↓
+Create processed analysis tables
+        ↓
+Build Power BI dashboard
+        ↓
+Generate election insights
+```
 
-   Constituency Flip Story
+---
 
-      ![Dashboard Page 2](image-2.png)
+## Dashboard Pages
 
-   Margin of Victory Analysis
+The Power BI dashboard contains three main pages.
 
-      ![Dashboard Page 3](image-3.png)
+### 1. Geographic Story
 
- * Conclusion
+This page shows region-wise seat distribution and party performance across Tamil Nadu regions.
 
-This project helped in understanding how election data can be cleaned, analyzed, and visualized using Python and Power BI. The analysis shows regional voting patterns, constituency flips, party performance, and margin-based competitiveness.
+It helps understand which parties performed better in different regions.
 
-This project demonstrates practical skills in data cleaning, exploratory data analysis, dashboard creation, and business-style storytelling using data.
+![Geographic Story](assets/geographic_story.png)
+
+---
+
+### 2. Constituency Flip Story
+
+This page shows constituencies where the winning party changed between 2021 and 2026.
+
+It helps identify political shifts at the constituency level.
+
+![Constituency Flip Story](assets/constituency_flip_story.png)
+
+---
+
+### 3. Margin of Victory Analysis
+
+This page compares victory margins between 2021 and 2026.
+
+It identifies stronghold constituencies and close-contest battlegrounds.
+
+![Margin of Victory Analysis](assets/margin_analysis.png)
+
+---
+
+## Key Insights
+
+- Total constituencies analyzed: **234**
+- Total regions analyzed: **6**
+- Total flipped constituencies: **71**
+- Constituencies with no change: **163**
+- Average margin in 2021: **22,717.83**
+- Average margin in 2026: **16,742.37**
+
+The average victory margin decreased in 2026 compared to 2021.
+
+This indicates that the 2026 election was more competitive than the 2021 election.
+
+---
+
+## Analysis Performed
+
+### Constituency Flip Analysis
+
+The project compares winning parties in 2021 and 2026 for each constituency.
+
+If the winning party changed, the constituency is marked as flipped.
+
+This helps understand where major political changes happened.
+
+---
+
+### Margin Analysis
+
+The margin of victory was calculated for each constituency.
+
+This was used to identify:
+
+- Strongholds with large victory margins
+- Battlegrounds with close contests
+- Overall election competitiveness
+
+---
+
+### Region-Wise Analysis
+
+Constituencies were grouped into regions.
+
+This helped compare party performance across different parts of Tamil Nadu.
+
+---
+
+## Project Structure
+
+```text
+TamilNaduElectionAnalysis/
+│
+├── data/
+│   ├── raw/
+│   │   ├── constituency_master.csv
+│   │   ├── tn2021_results.csv
+│   │   └── tn2026_results.csv
+│   │
+│   └── processed/
+│       ├── closest_10_2021.csv
+│       ├── closest_10_2026.csv
+│       ├── constituency_flip.csv
+│       ├── flip_summary.csv
+│       ├── margin_2021.csv
+│       ├── margin_2026.csv
+│       ├── region_seat_comparison.csv
+│       ├── strongholds_10_2021.csv
+│       ├── strongholds_10_2026.csv
+│       ├── winner_2021.csv
+│       └── winner_2026.csv
+│
+├── assets/
+│   ├── geographic_story.png
+│   ├── constituency_flip_story.png
+│   └── margin_analysis.png
+│
+├── notebooks/
+│   └── election_analysis.ipynb
+│
+├── dashboard/
+│   └── tamil_nadu_election_dashboard.pbix
+│
+├── README.md
+└── requirements.txt
+```
+
+---
+
+## How to Use This Project
+
+### 1. Clone the Repository
+
+```bash
+git clone <your-github-repository-link>
+cd TamilNaduElectionAnalysis
+```
+
+### 2. Install Required Libraries
+
+```bash
+pip install -r requirements.txt
+```
+
+### 3. Run the Python Analysis
+
+Open the notebook or Python script and run the data cleaning and analysis steps.
+
+### 4. Open Power BI Dashboard
+
+Open the `.pbix` file in Power BI Desktop to explore the dashboard.
+
+---
+
+## Business and Analytical Impact
+
+This project shows how election data can be transformed into useful insights.
+
+It can help users understand:
+
+- Regional voting behavior
+- Party-wise performance
+- Constituency-level political changes
+- Competitive constituencies
+- Stronghold regions
+- Election trend changes over time
+
+---
+
+## What I Learned
+
+While building this project, I learned how to:
+
+- Clean real-world election datasets
+- Fix constituency name mismatches
+- Merge multiple CSV files
+- Calculate winners and victory margins
+- Identify flipped constituencies
+- Build processed analysis tables
+- Create Power BI dashboards
+- Present insights using data storytelling
+
+---
+
+## Conclusion
+
+This project helped in understanding how election data can be cleaned, analyzed, and visualized using Python and Power BI.
+
+The analysis shows regional voting patterns, constituency flips, party performance, and margin-based competitiveness.
+
+The project demonstrates practical skills in data cleaning, exploratory data analysis, dashboard creation, and business-style storytelling using data.
+
+---
+
+## Author
+
+Built by **Sujitha** as a Data Analysis, Python, and Power BI portfolio project.
